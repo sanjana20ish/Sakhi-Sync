@@ -1,0 +1,230 @@
+{
+  "people": [
+    {
+      "key": "anu",
+      "name": "Anu",
+      "age": 27,
+      "area": "Grove circle",
+      "language": "Telugu"
+    },
+    {
+      "key": "meera",
+      "name": "Meera",
+      "age": 32,
+      "area": "Lake circle",
+      "language": "Hindi"
+    },
+    {
+      "key": "nila",
+      "name": "Nila",
+      "age": 24,
+      "area": "Hill circle",
+      "language": "Tamil"
+    },
+    {
+      "key": "leela",
+      "name": "Leela",
+      "age": 36,
+      "area": "Grove circle",
+      "language": "Kannada"
+    },
+    {
+      "key": "maya",
+      "name": "Maya",
+      "age": 30,
+      "area": "Lake circle",
+      "language": "Malayalam"
+    },
+    {
+      "key": "tara",
+      "name": "Tara",
+      "age": 29,
+      "area": "Hill circle",
+      "language": "English"
+    }
+  ],
+  "languages": [
+    "Telugu",
+    "Hindi",
+    "Kannada",
+    "Tamil",
+    "Malayalam",
+    "English"
+  ],
+  "questions": [
+    {
+      "topic": "Cycle pattern",
+      "short": "Cycle pattern",
+      "ask": "How regular are her periods?",
+      "help": "Choose the answer this fictional participant might give.",
+      "options": [
+        "Usually regular",
+        "Sometimes irregular",
+        "Often irregular",
+        "Not sure / prefer not to say"
+      ]
+    },
+    {
+      "topic": "Cycle length",
+      "short": "Time between periods",
+      "ask": "Roughly how long is her cycle?",
+      "help": "Count from the first day of one period to the first day of the next. These are example answers, not medical cutoffs.",
+      "options": [
+        "About 25 days",
+        "About 28 days",
+        "About 32 days",
+        "It varies",
+        "Not sure"
+      ]
+    },
+    {
+      "topic": "Reported symptoms",
+      "short": "Reported symptom",
+      "ask": "Which symptom would she like to mention?",
+      "help": "Choose one example for this check-in. This is her account, not a verified finding.",
+      "options": [
+        "Period cramps",
+        "Tiredness",
+        "A change in bleeding",
+        "No symptom to mention",
+        "Prefer not to say"
+      ]
+    },
+    {
+      "topic": "Health history",
+      "short": "Reported history",
+      "ask": "What past health information does she report?",
+      "help": "Record what the sample participant says. No medical history is being confirmed here.",
+      "options": [
+        "No past concern mentioned",
+        "A previous menstrual concern",
+        "Previously told she had anaemia",
+        "Not discussed"
+      ]
+    },
+    {
+      "topic": "Next step",
+      "short": "Requested next step",
+      "ask": "What would she like to happen next?",
+      "help": "This choice alone sets the illustrative result label. It does not measure health risk or urgency.",
+      "options": [
+        "Keep the record only",
+        "Request a routine check-in",
+        "Ask an ASHA worker to review the note"
+      ],
+      "id": "requested-next-step"
+    }
+  ],
+  "outcomes": [
+    {
+      "name": "Green",
+      "key": "green",
+      "title": "Record only",
+      "why": "The participant chose to keep the record without requesting a follow-up.",
+      "next": "The worker can read the entry. No follow-up is requested.",
+      "choice": "Keep the record only"
+    },
+    {
+      "name": "Yellow",
+      "key": "yellow",
+      "title": "Routine check-in requested",
+      "why": "The participant chose a routine check-in with a worker.",
+      "next": "Review the entry on the ASHA desk and mark the practice check-in complete.",
+      "choice": "Request a routine check-in"
+    },
+    {
+      "name": "Red",
+      "key": "red",
+      "title": "Worker review requested",
+      "why": "The participant specifically asked an ASHA worker to review the note.",
+      "next": "Open the note on the ASHA desk and acknowledge the review. Red is not a medical warning.",
+      "choice": "Ask an ASHA worker to review the note"
+    }
+  ],
+  "initialRecords": [
+    {
+      "number": 103,
+      "person": "nila",
+      "language": "Tamil",
+      "answers": [
+        1,
+        3,
+        0,
+        1,
+        2
+      ],
+      "reviewed": false,
+      "closed": false
+    },
+    {
+      "number": 102,
+      "person": "meera",
+      "language": "Hindi",
+      "answers": [
+        0,
+        1,
+        1,
+        3,
+        1
+      ],
+      "reviewed": true,
+      "closed": false
+    },
+    {
+      "number": 101,
+      "person": "leela",
+      "language": "Kannada",
+      "answers": [
+        0,
+        1,
+        3,
+        0,
+        0
+      ],
+      "reviewed": true,
+      "closed": true
+    },
+    {
+      "number": 100,
+      "person": "anu",
+      "language": "Telugu",
+      "answers": [
+        1,
+        3,
+        1,
+        1,
+        1
+      ],
+      "reviewed": true,
+      "closed": true
+    },
+    {
+      "number": 99,
+      "person": "maya",
+      "language": "Malayalam",
+      "answers": [
+        3,
+        4,
+        0,
+        3,
+        2
+      ],
+      "reviewed": true,
+      "closed": true
+    },
+    {
+      "number": 98,
+      "person": "tara",
+      "language": "English",
+      "answers": [
+        2,
+        3,
+        2,
+        1,
+        0
+      ],
+      "reviewed": true,
+      "closed": true
+    }
+  ]
+}
